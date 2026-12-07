@@ -1,13 +1,11 @@
-<!-- 1. Rich Multi-Layered Animated Hero Banner -->
+<!-- 1. Local Hero Banner (Zero Vercel Dependency) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,35:0F172A,72:1E3A8A,100:0284C7&height=310§ion=header&text=DARPAN%20SANDESH%20OVHAL&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=MCA%20(Sem%20III)%20%E2%80%A2%20Cloud%20Infrastructure%20%E2%80%A2%20Linux%20Admin%20%E2%80%A2%20DevSecOps&descAlignY=58&descSize=20" width="100%" alt="Darpan Sandesh Ovhal Animated Banner"/>
+  <img src="./assets/Darpan%20Ovhal_%20Cloud%20and%20DevOps%20Journey.png" width="100%" alt="Darpan Sandesh Ovhal Banner"/>
 </p>
 
-<!-- 2. Multi-Line Animated Terminal Typing Banner -->
+<!-- 2. Multi-Line Animated Terminal Typing Banner (Local Asset) -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2600&pause=900&color=38BDF8¢er=true&vCenter=true&multiline=true&repeat=true&width=1050&height=105&lines=%F0%9F%93%8D+Pune%2C+India+%E2%80%A2+Building+Resilient+Cloud+%26+Security+Automation;%F0%9F%8E%93+MCA+(Sem+III)+%40+NMIET+%7C+Linux+Foundation+LFS101+Certified;%E2%9A%99%EF%B8%8F+AWS+%E2%80%A2+Linux+Hardening+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD" width="100%" alt="Animated Terminal Typing" />
-  </a>
+  <img src="./assets/hero-typing.svg" width="100%" alt="Animated Terminal Typing" />
 </p>
 
 <!-- 3. Action & Live Counter Badges -->
@@ -29,9 +27,9 @@
 
 ## 🖥️ Live Terminal Profile (`darpan@cloud-lab:~`)
 
-<!-- Full-Width Large Animated SVG Terminal -->
+<!-- Full-Width Large Animated SVG Terminal (Local Asset) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=1800&pause=600&color=22D3EE&background=0D1117¢er=false&vCenter=true&multiline=true&width=1050&height=340&lines=%E2%9D%AF+cat+profile.yml;%E2%80%A2+Name%3A+Darpan+Sandesh+Ovhal;%E2%80%A2+Education%3A+MCA+(Sem+III)+%40+NMIET+(PCET)+%7C+BCA+Graduate+(YCMOU);%E2%80%A2+Location%3A+Pune%2C+Maharashtra%2C+India;%E2%80%A2+Programs%3A+NIELIT+Delhi+%C3%97+Kyndryl+DevSecOps+%7C+MIDC+SDC+Cloud+Dev+%7C+OWASP+PCCOE+SOC;%E2%80%A2+Certified%3A+Linux+Foundation+Introduction+to+Linux+(LFS101)+%E2%80%94+Credly+Verified;%E2%80%A2+Core+Focus%3A+AWS+Architecture%2C+Linux+Hardening%2C+Containers%2C+IaC%2C+CI%2FCD+Security" width="100%" alt="Animated Terminal Session" />
+  <img src="./assets/terminal-session.svg" width="100%" alt="Animated Terminal Session" />
 </p>
 
 <!-- Animated Neon Divider -->
@@ -120,33 +118,3 @@ flowchart LR
     style D fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
     style E fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
     style F fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
-```
-
-## 📌 Featured Hands-On Labs, Training & Credentials
-
-* 🔐 **AWS EC2 Multi-User SSH Architecture & Permission Hardening:** Configured custom 3072-bit RSA key-pair authentication, dedicated Linux user isolation, `chown`/`chmod` `authorized_keys` troubleshooting, and SCP key transfers on Ubuntu EC2 instances.
-* 🏅 **Linux Foundation Certified — Introduction to Linux (LFS101):** Verified completion of core Linux system administration, filesystem hierarchy, and shell fundamentals (Credly Verified Digital Badge).
-* ⚙️ **NIELIT Delhi × Kyndryl Joint DevSecOps Program:** Hands-on training across end-to-end CI/CD pipelines, Jenkins, Docker containerization, Kubernetes, Terraform IaC, and AWS security practices.
-* ☁️ **Cloud Application Development & Benchmarking (MIDC SDC & Edupark):** Achieved **95% assessment accuracy** on IT-ITeS & Cloud Computing fundamentals alongside practical cloud deployment labs.
-* 🛡️ **Cybersecurity & Blue Team Operations:** Completed SOC & Blue Team security training under **OWASP PCCOE × ThunderCipher**, focusing on defensive monitoring and threat analysis.
-
-<!-- Animated Neon Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
-</p>
-
-## 📊 Live GitHub Telemetry & Contribution Pulse
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DarpanSandeshOvhal&bg_color=0D1117&color=38BDF8&line=0284C7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity%20Telemetry" width="100%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DarpanSandeshOvhal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" width="49%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=DarpanSandeshOvhal&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="49%" alt="GitHub Streak" />
-</p>
-
-<!-- Animated Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,40:1D4ED8,75:0F172A,100:090D16&height=150§ion=footer" width="100%" alt="Animated Footer"/>
-</p>
