@@ -5,7 +5,7 @@
 
 <!-- 2. Multi-Line Animated Terminal Typing Banner (Local Asset) -->
 <p align="center">
-  <img src="gemini-svg_1.svg" width="100%" alt="Animated Terminal Typing" />
+  <img src="gemini-svg_4.svg" width="100%" alt="Animated Terminal Typing" />
 </p>
 
 <!-- 3. Action & Live Counter Badges -->
