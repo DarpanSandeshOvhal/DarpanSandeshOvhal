@@ -118,3 +118,5 @@ flowchart LR
     style D fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
     style E fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
     style F fill:#0F172A,stroke:#38BDF8,stroke-width:3px,color:#F8FAFC
+
+> **Darpan Sandesh Ovhal** — MCA student (2027) at NMIET building practical **Cloud, DevOps / DevSecOps, and Linux Systems** workflows. I provision AWS infrastructure with Terraform (`ap-south-1`), manage `systemd`/Linux services, and document real troubleshooting from hands-on terminal labs. Targeting entry-level Cloud, DevOps, and Linux Administration roles.
