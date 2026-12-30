@@ -5,7 +5,7 @@
 
 <!-- 2. Multi-Line Animated Terminal Typing Banner (Local Asset) -->
 <p align="center">
-  <img src="./assets/hero-typing.svg" width="100%" alt="Animated Terminal Typing" />
+  <img src="./assets/gemini-svg_1.svg" width="100%" alt="Animated Terminal Typing" />
 </p>
 
 <!-- 3. Action & Live Counter Badges -->
@@ -29,7 +29,7 @@
 
 <!-- Full-Width Large Animated SVG Terminal (Local Asset) -->
 <p align="center">
-  <img src="./assets/terminal-session.svg" width="100%" alt="Animated Terminal Session" />
+  <img src="./assets/gemini-svg.svg" width="100%" alt="Animated Terminal Session" />
 </p>
 
 <!-- Animated Neon Divider -->
