@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Animated Typing Terminal">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <clipPath id="type1">
+      <rect x="64" y="32" width="0" height="36">
+        <animate attributeName="width" dur="13.5s" repeatCount="indefinite" values="0;924;924;0;0" keyTimes="0;0.25;0.32;0.33;1" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="type2">
+      <rect x="64" y="32" width="0" height="36">
+        <animate attributeName="width" dur="13.5s" repeatCount="indefinite" values="0;0;554;554;0;0" keyTimes="0;0.34;0.58;0.65;0.66;1" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="type3">
+      <rect x="64" y="32" width="0" height="36">
+        <animate attributeName="width" dur="13.5s" repeatCount="indefinite" values="0;0;541;541;0" keyTimes="0;0.67;0.91;0.98;1" />
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 22px;
+        font-weight: 600;
+        fill: #F8FAFC;
+      }
+      .prompt { fill: #38BDF8; font-weight: 700; }
+      .sub { font-size: 15px; fill: #94A3B8; font-weight: 400; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="130" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#bar)" />
+
+  <text x="36" y="58" class="mono prompt">$</text>
+
+  <g clip-path="url(#type1)">
+    <text x="64" y="58" class="mono">cloud --role="Cloud &amp; DevSecOps" --iac="Terraform" --os="Linux / RHEL"</text>
+  </g>
+  <g clip-path="url(#type2)">
+    <text x="64" y="58" class="mono">terraform apply -auto-approve # ap-south-1</text>
+  </g>
+  <g clip-path="url(#type3)">
+    <text x="64" y="58" class="mono">systemctl status hello.service --no-pager</text>
+  </g>
+
+  
+  <rect x="0" y="0" width="12" height="24" fill="#38BDF8" opacity="0">
+    <animateTransform attributeName="transform" type="translate" dur="13.5s" repeatCount="indefinite" values="64 38; 988 38; 988 38; 64 38; 618 38; 618 38; 64 38; 605 38; 605 38; 64 38" keyTimes="0;0.25;0.32;0.34;0.58;0.65;0.67;0.91;0.98;1" calcMode="linear" />
+    <animate attributeName="opacity" dur="13.5s" repeatCount="indefinite" values="1;1;0;0;1;1;0;0;1;1;0" keyTimes="0;0.25;0.26;0.33;0.34;0.58;0.59;0.66;0.67;0.91;0.92" calcMode="discrete" />
+  </rect>
+
+  <text x="64" y="98" class="mono sub">
+    MCA (2027) @ NMIET · AWS · Terraform · Docker · Kubernetes · GitHub Actions · Jenkins
+  </text>
+</svg>
