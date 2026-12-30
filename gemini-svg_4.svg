@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Animated Terminal Session">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#060A13" />
+    </linearGradient>
+
+    <clipPath id="clipCmd1">
+      <rect x="268" y="62" width="0" height="28">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" values="0;0;430;430;0" keyTimes="0;0.02;0.17;0.94;1" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipCmd2">
+      <rect x="268" y="142" width="0" height="28">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" values="0;0;650;650;0" keyTimes="0;0.30;0.51;0.94;1" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipCmd3">
+      <rect x="268" y="222" width="0" height="28">
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" values="0;0;410;410;0" keyTimes="0;0.63;0.80;0.94;1" />
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14px; fill: #94A3B8; }
+      .prompt { font-size: 18px; font-weight: 700; fill: #38BDF8; }
+      .cmd { font-size: 18px; fill: #F8FAFC; }
+      .ok { font-size: 17px; fill: #10B981; }
+      .out { font-size: 17px; fill: #E2E8F0; }
+      .status { font-size: 18px; fill: #F8FAFC; }
+      .foot { font-size: 14px; fill: #64748B; }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="320" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="2" />
+  <path d="M0 14 Q0 0 14 0 L1186 0 Q1200 0 1200 14 L1200 42 L0 42 Z" fill="#111827" />
+
+  
+  <circle cx="28" cy="21" r="7" fill="#EF4444" />
+  <circle cx="50" cy="21" r="7" fill="#F59E0B" />
+  <circle cx="72" cy="21" r="7" fill="#10B981" />
+
+  <text x="600" y="26" text-anchor="middle" class="mono title">
+    darpan@cloud-lab: ~/infrastructure
+  </text>
+
+  
+  <text x="32" y="82" class="mono prompt" opacity="0">
+    darpan@cloud-lab:~$
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.94;0.96;1" calcMode="discrete" />
+  </text>
+  <g clip-path="url(#clipCmd1)">
+    <text x="268" y="82" class="mono cmd">terraform plan -var="region=ap-south-1"</text>
+  </g>
+
+  
+  <text x="32" y="118" class="mono ok" opacity="0">
+    Plan: 6 to add (VPC, Subnets, IGW, Security Group, EC2, S3), 0 to change, 0 to destroy.
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.19;0.94;0.96;1" calcMode="discrete" />
+  </text>
+
+  
+  <text x="32" y="162" class="mono prompt" opacity="0">
+    darpan@cloud-lab:~$
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.21;0.22;0.94;0.96;1" calcMode="discrete" />
+  </text>
+  <g clip-path="url(#clipCmd2)">
+    <text x="268" y="162" class="mono cmd">systemctl is-active hello.service &amp;&amp; docker ps --format "{{.Names}}"</text>
+  </g>
+
+  
+  <text x="32" y="198" class="mono out" opacity="0">
+    active   |   cicd-runner   hardened-nginx   sec-scanner
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.52;0.53;0.94;0.96;1" calcMode="discrete" />
+  </text>
+
+  
+  <text x="32" y="242" class="mono prompt" opacity="0">
+    darpan@cloud-lab:~$
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.56;0.94;0.96;1" calcMode="discrete" />
+  </text>
+  <g clip-path="url(#clipCmd3)">
+    <text x="268" y="242" class="mono status">status="ready_for_cloud_devops_roles"</text>
+  </g>
+
+  
+  <text x="32" y="292" class="mono foot">
+    region=ap-south-1 · state=local-lab · verified via journalctl &amp; terraform validate
+  </text>
+
+  
+  <rect x="0" y="0" width="11" height="22" fill="#10B981" opacity="0">
+    <animateTransform attributeName="transform" type="translate" dur="20s" repeatCount="indefinite" values="268 64; 268 64; 698 64; 268 144; 268 144; 918 144; 268 224; 268 224; 678 224; 268 64" keyTimes="0;0.02;0.17;0.21;0.30;0.51;0.55;0.63;0.80;1" calcMode="linear" />
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;1;1;0;0;1;1;0;0;1;1;0;0" keyTimes="0;0.01;0.17;0.175;0.215;0.22;0.51;0.515;0.555;0.56;0.82;0.94;1" calcMode="discrete" />
+  </rect>
+</svg>
