@@ -29,7 +29,7 @@
 
 <!-- Full-Width Large Animated SVG Terminal (Local Asset) -->
 <p align="center">
-  <img src="gemini-svg.svg" width="100%" alt="Animated Terminal Session" />
+  <img src="gemini-svg_4.svg" width="100%" alt="Animated Terminal Session" />
 </p>
 
 <!-- Animated Neon Divider -->
