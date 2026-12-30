@@ -135,11 +135,12 @@ flowchart LR
 
 ## 🎓 Certifications & Training
 
-* **Linux Foundation LFS101:** Introduction to Linux (Credly digital badge)
-* **Cloud Application Developer (NSQF Level 5):** MIDC Skill Development Centre & Eduspark International, Pune
-* **NIELIT DevSecOps Training (Batch 15):** AWS CI/CD & DevSecOps fundamentals
-* **OWASP PCCOE & ThunderCipher:** Cybersecurity Training Program (SOC & Blue Team track)
-* **Red Hat Academy & KodeKloud Labs:** Linux Administration, Ansible, OpenShift, Docker, Kubernetes & IaC
+* **Linux Foundation LFS101:**
+  Introduction to Linux (Credly digital badge)
+* **Cloud Application Developer (NSQF Level 5):**
+  MIDC Skill Development Centre & Eduspark International, Pune
+* **NIELIT DevSecOps Training (Batch 15):**
+  AWS CI/CD & DevSecOps fundamentals
 
 ---
 
