@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Animated Terminal Typing">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="120" rx="12" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2" />
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <text x="36" y="54" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">
+    $
+  </text>
+
+  <g clip-path="url(#line1Clip)">
+    <defs>
+      <clipPath id="line1Clip">
+        <rect x="64" y="26" width="1080" height="40">
+          <animate attributeName="width" from="0" to="1080" dur="2.2s" fill="freeze" />
+        </rect>
+      </clipPath>
+    </defs>
+    <text x="64" y="54" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="600">
+      cloud --role="Cloud &amp; DevSecOps" --iac="Terraform" --os="Linux / RHEL"
+    </text>
+  </g>
+
+  <text x="64" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">
+    MCA (2027) @ NMIET · AWS · Docker · Kubernetes · SOC &amp; Blue Team
+  </text>
+
+  <rect x="1148" y="34" width="12" height="24" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.5;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>
