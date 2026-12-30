@@ -121,3 +121,30 @@ flowchart LR
 ```
 
 > **Darpan Sandesh Ovhal** — MCA student (2027) at NMIET building practical **Cloud, DevOps / DevSecOps, and Linux Systems** workflows. I provision AWS infrastructure with Terraform (`ap-south-1`), manage `systemd`/Linux services, and document real troubleshooting from hands-on terminal labs. Targeting entry-level Cloud, DevOps, and Linux Administration roles.
+
+
+## 🚀 Featured Projects
+
+| Project | Stack | What It Does | Link |
+| :--- | :--- | :--- | :--- |
+| **One-Click Web Server Deployment** | Terraform, AWS VPC, Subnets, IGW, SG, EC2 (`user_data`) | Provisions custom networking (`10.0.0.0/16`, `10.0.1.0/24`), bootstraps Apache (`t3.micro`), and handles lifecycle updates via `user_data_replace_on_change` | [Repo](https://github.com/DarpanSandeshOvhal/YOUR-REPO-NAME) |
+| **Direct S3 Static Website Hosting** | Terraform, AWS S3, Bucket Policy, Public Access Block | Deploys static hosting (`index.html` / `error.html`) declaratively with `filemd5` ETag drift tracking and explicit `depends_on` ordering | [Repo](https://github.com/DarpanSandeshOvhal/YOUR-REPO-NAME) |
+| **Custom `systemd` Daemon Lab** | Linux, Bash, `systemd`, `journalctl`, EC2 | Runs and monitors a custom background unit (`hello.service`) executing a looped Bash script with service and log verification | [Repo](https://github.com/DarpanSandeshOvhal/YOUR-REPO-NAME) |
+
+
+
+## 🎓 Certifications & Training
+
+* **Linux Foundation LFS101:** Introduction to Linux (Credly digital badge)
+* **Cloud Application Developer (NSQF Level 5):** MIDC Skill Development Centre & Eduspark International, Pune
+* **NIELIT DevSecOps Training (Batch 15):** AWS CI/CD & DevSecOps fundamentals
+* **OWASP PCCOE & ThunderCipher:** Cybersecurity Training Program (SOC & Blue Team track)
+* **Red Hat Academy & KodeKloud Labs:** Linux Administration, Ansible, OpenShift, Docker, Kubernetes & IaC
+
+---
+
+<p align="center">
+  <b>Open to entry-level Cloud, DevOps & Linux roles</b> · Pune, India<br>
+  <a href="https://www.linkedin.com/in/darpan-ovhal">LinkedIn</a> ·
+  <a href="https://github.com/DarpanSandeshOvhal?tab=repositories">GitHub Repositories</a>
+</p>
